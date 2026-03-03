@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#509070" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Person 1 -->
+  <circle cx="40" cy="25" r="8"/>
+  <line x1="40" y1="33" x2="40" y2="60"/>
+  <line x1="40" y1="42" x2="28" y2="52"/>
+  <line x1="40" y1="42" x2="52" y2="52"/>
+  <line x1="40" y1="60" x2="30" y2="80"/>
+  <line x1="40" y1="60" x2="50" y2="80"/>
+
+  <!-- Person 2 (seated/crouching) -->
+  <circle cx="82" cy="62" r="8"/>
+  <path d="M82 70 Q75 80 68 85" stroke-width="1.5"/>
+  <path d="M82 70 Q89 80 92 85" stroke-width="1.5"/>
+  <line x1="82" y1="72" x2="70" y2="72"/>
+
+  <!-- Bowl / meal -->
+  <path d="M55 75 Q60 80 70 80 Q80 80 85 75" stroke-width="1.5"/>
+  <line x1="55" y1="75" x2="85" y2="75"/>
+
+  <!-- Stars / warmth -->
+  <circle cx="60" cy="30" r="1.5" fill="#509070" stroke="none"/>
+  <circle cx="70" cy="22" r="1.5" fill="#509070" stroke="none"/>
+  <circle cx="80" cy="32" r="1.5" fill="#509070" stroke="none"/>
+
+  <!-- Heart -->
+  <path d="M55 45 C55 42 52 38 48 40 C44 42 44 48 50 53 C54 56 55 57 55 57 C55 57 56 56 60 53 C66 48 66 42 62 40 C58 38 55 42 55 45Z" stroke-width="1.2"/>
+</svg>

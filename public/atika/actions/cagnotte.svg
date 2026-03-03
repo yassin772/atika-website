@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#509070" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Piggy bank / jar shape -->
+  <ellipse cx="60" cy="75" rx="30" ry="32"/>
+  <!-- Jar neck -->
+  <path d="M48 43 L72 43 L72 50 Q66 48 60 48 Q54 48 48 50Z"/>
+  <!-- Lid -->
+  <rect x="44" y="38" width="32" height="8" rx="3"/>
+
+  <!-- Coin slot -->
+  <line x1="54" y1="43" x2="66" y2="43"/>
+
+  <!-- Coin going in -->
+  <ellipse cx="60" cy="35" rx="7" ry="3.5"/>
+
+  <!-- Euro sign inside jar -->
+  <text x="52" y="82" font-family="Georgia, serif" font-size="18" stroke-width="1" fill="none">€</text>
+
+  <!-- Small coins around -->
+  <ellipse cx="22" cy="60" rx="7" ry="3.5" transform="rotate(-20 22 60)"/>
+  <ellipse cx="98" cy="60" rx="7" ry="3.5" transform="rotate(20 98 60)"/>
+
+  <!-- Hearts floating -->
+  <path d="M25 30 C25 28 23 25 21 26 C19 27 19 30 22 33 C23 34 25 35 25 35 C25 35 27 34 28 33 C31 30 31 27 29 26 C27 25 25 28 25 30Z" stroke-width="1.2"/>
+  <path d="M95 30 C95 28 93 25 91 26 C89 27 89 30 92 33 C93 34 95 35 95 35 C95 35 97 34 98 33 C101 30 101 27 99 26 C97 25 95 28 95 30Z" stroke-width="1.2"/>
+</svg>
